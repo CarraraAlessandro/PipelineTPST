@@ -1,0 +1,14 @@
+#title
+{
+    background-color: cyan;
+    color: black;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 36px;
+    font-weight: bold;
+    text-align: center;
+}
+body
+{
+    margin: 0px;
+    background-color: aliceblue;
+}
